@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  electric:
+    image: electricsql/electric:latest
+    environment:
+      DATABASE_URL: postgresql://neondb_owner:npg_gufw6jHsrb3O@ep-orange-tree-aefdge6w-pooler.c-2.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+      ELECTRIC_SECRET: some-long-random-secret
+    ports:
+      - "5133:3000"
